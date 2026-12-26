@@ -553,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0085-maximal-rectangle) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0115-distinct-subsequences) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0410-split-array-largest-sum](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0410-split-array-largest-sum) |
@@ -876,6 +877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0107-binary-tree-level-order-traversal-ii) |
@@ -904,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0107-binary-tree-level-order-traversal-ii) |
@@ -932,6 +935,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0095-unique-binary-search-trees-ii) |
 | [0173-binary-search-tree-iterator](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -1004,6 +1008,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0051-n-queens) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0095-unique-binary-search-trees-ii) |
 | [0257-binary-tree-paths](https://github.com/Nikhilbhati007/DSA-lab/tree/master/0257-binary-tree-paths) |
 ## Binary Indexed Tree
 |  |
